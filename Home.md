@@ -1,4 +1,4 @@
-## 九章算法班 2022版
+## [九章算法班 2022版](https://www.jiuzhang.com/course/71/)
 
 - [ ] 第一章【直播】资深面试官揭秘算法面试速成技巧 - 怎样做到 Bug Free 和刷100题等于别人刷300题
 - [ ] 第二章【视频】FB面试官揭秘算法面试速成技巧 - 怎样做到 Bug Free 和刷100题等于别人刷300题（令狐版）
@@ -14,7 +14,7 @@
 - [ ] 第十二章【视频】简约而不简单——二分法学习的四重境界（令狐版）
 - [ ] 第十三章【互动】队列知识点从易到难
 - [x] [第十四章【互动】宽度优先搜索与图论入门](https://github.com/go-rythm/n9r/tree/main/bfs)
-- [ ] [第十五章【互动】用递归实现遍历法和分治法](https://github.com/go-rythm/n9r/tree/main/recursion)
+- [x] [第十五章【互动】用递归实现遍历法和分治法](https://github.com/go-rythm/n9r/tree/main/recursion)
 - [ ] 第十六章【互动】使用非递归实现二叉树的遍历
 - [x] [第十七章【直播】性价比之王——宽度优先搜索](https://github.com/go-rythm/n9r/tree/main/bfs2)
 - [ ] 第十八章【直播】解决99%二叉树问题的算法——分治法
