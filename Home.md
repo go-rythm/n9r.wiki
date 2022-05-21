@@ -17,9 +17,9 @@
 - [x] [第十五章【互动】用递归实现遍历法和分治法](https://github.com/go-rythm/n9r/tree/main/recursion)
 - [ ] 第十六章【互动】使用非递归实现二叉树的遍历
 - [x] [第十七章【直播】性价比之王——宽度优先搜索](https://github.com/go-rythm/n9r/tree/main/bfs2)
-- [ ] 第十八章【直播】解决99%二叉树问题的算法——分治法
+- [x] [第十八章【直播】解决99%二叉树问题的算法——分治法](https://github.com/go-rythm/n9r/tree/main/dnc)
 - [x] [第十九章【视频】性价比之王——宽度优先搜索（令狐版）](https://github.com/go-rythm/n9r/tree/main/bfs2)
-- [ ] 第二十章【视频】解决99%二叉树问题的算法——分治法（令狐版）
+- [x] [第二十章【视频】解决99%二叉树问题的算法——分治法（令狐版）](https://github.com/go-rythm/n9r/tree/main/dnc)
 - [ ] 第二十一章【互动】组合类DFS
 - [ ] 第二十二章【互动】排列类DFS
 - [ ] 第二十三章【互动】哈希表的原理
