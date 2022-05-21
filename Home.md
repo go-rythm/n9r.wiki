@@ -15,7 +15,7 @@
 - [ ] 第十三章【互动】队列知识点从易到难
 - [x] [第十四章【互动】宽度优先搜索与图论入门](https://github.com/go-rythm/n9r/tree/main/bfs)
 - [x] [第十五章【互动】用递归实现遍历法和分治法](https://github.com/go-rythm/n9r/tree/main/recursion)
-- [ ] 第十六章【互动】使用非递归实现二叉树的遍历
+- [x] [第十六章【互动】使用非递归实现二叉树的遍历](https://github.com/go-rythm/n9r/tree/main/bfs3)
 - [x] [第十七章【直播】性价比之王——宽度优先搜索](https://github.com/go-rythm/n9r/tree/main/bfs2)
 - [x] [第十八章【直播】解决99%二叉树问题的算法——分治法](https://github.com/go-rythm/n9r/tree/main/dnc)
 - [x] [第十九章【视频】性价比之王——宽度优先搜索（令狐版）](https://github.com/go-rythm/n9r/tree/main/bfs2)
@@ -52,3 +52,4 @@
 - [ ] 第五十章【互动】匹配型动态规划入门
 - [ ] 第五十一章【互动】划分型动态规划入门
 - [ ] 第五十二章【互动】接龙型动态规划的二分解法
+
