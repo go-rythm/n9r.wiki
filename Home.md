@@ -1,4 +1,4 @@
-## [九章算法班 2022版](https://www.jiuzhang.com/course/71/)
+## [九章算法班 2022版](https://www.jiuzhang.com/course/71/) ![](https://us-central1-progress-markdown.cloudfunctions.net/progress/15)
 
 - [ ] 第一章【直播】资深面试官揭秘算法面试速成技巧 - 怎样做到 Bug Free 和刷100题等于别人刷300题
 - [ ] 第二章【视频】FB面试官揭秘算法面试速成技巧 - 怎样做到 Bug Free 和刷100题等于别人刷300题（令狐版）
@@ -20,7 +20,7 @@
 - [x] [第十八章【直播】解决99%二叉树问题的算法——分治法](https://github.com/go-rythm/n9r/tree/main/dnc)
 - [x] [第十九章【视频】性价比之王——宽度优先搜索（令狐版）](https://github.com/go-rythm/n9r/tree/main/bfs2)
 - [x] [第二十章【视频】解决99%二叉树问题的算法——分治法（令狐版）](https://github.com/go-rythm/n9r/tree/main/dnc)
-- [ ] 第二十一章【互动】组合类DFS
+- [x] [第二十一章【互动】组合类DFS](https://github.com/go-rythm/n9r/tree/main/dfs)
 - [ ] 第二十二章【互动】排列类DFS
 - [ ] 第二十三章【互动】哈希表的原理
 - [ ] 第二十四章【互动】堆的基本原理
@@ -52,4 +52,3 @@
 - [ ] 第五十章【互动】匹配型动态规划入门
 - [ ] 第五十一章【互动】划分型动态规划入门
 - [ ] 第五十二章【互动】接龙型动态规划的二分解法
-
