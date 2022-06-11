@@ -1,4 +1,4 @@
-## [九章算法班 2022版](https://www.jiuzhang.com/course/71/) 9/52 ![](https://us-central1-progress-markdown.cloudfunctions.net/progress/17) 
+## [九章算法班 2022版](https://www.jiuzhang.com/course/71/) 10/52 ![](https://us-central1-progress-markdown.cloudfunctions.net/progress/19) 
 
 - [ ] 第一章【直播】资深面试官揭秘算法面试速成技巧 - 怎样做到 Bug Free 和刷100题等于别人刷300题
 - [ ] 第二章【视频】FB面试官揭秘算法面试速成技巧 - 怎样做到 Bug Free 和刷100题等于别人刷300题（令狐版）
@@ -24,7 +24,7 @@
 - [ ] 第二十二章【互动】排列类DFS
 - [x] [第二十三章【互动】哈希表的原理](https://github.com/go-rythm/n9r/tree/main/hash)
 - [ ] 第二十四章【互动】堆的基本原理
-- [ ] 第二十五章【直播】刷人利器——深度优先搜索
+- [x] [第二十五章【直播】刷人利器——深度优先搜索](https://github.com/go-rythm/n9r/tree/main/dfs2)
 - [ ] 第二十六章【直播】高频数据结构——哈希表与堆
 - [ ] 第二十七章【视频】刷人利器——深度优先搜索（令狐版）
 - [ ] 第二十八章【视频】高频数据结构——哈希表与堆（令狐版）
